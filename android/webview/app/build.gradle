@@ -1,0 +1,23 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.phyang.wordle7solver"
+    compileSdk 35
+
+    def appVersionName = project.findProperty("VERSION_NAME") ?: "1.0.0"
+    def appVersionCode = (project.findProperty("VERSION_CODE") ?: "3") as Integer
+
+    defaultConfig {
+        applicationId "com.phyang.wordle7solver"
+        minSdk 23
+        targetSdk 35
+        versionCode appVersionCode
+        versionName appVersionName
+    }
+}
+
+dependencies {
+    implementation "androidx.webkit:webkit:1.12.1"
+}

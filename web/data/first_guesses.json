@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "generatedBy": "tools/precompute-first-guesses.mjs",
+  "method": "Exact Wordle feedback entropy over all candidate answers. For word lists above 8000 words, guesses are searched within the top 5000 static letter/position probe words.",
+  "wordLengths": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "guesses": {
+    "3": {
+      "word": "sae",
+      "entropy": 2.790652,
+      "expectedRemaining": 504.307042,
+      "worstBucket": 932,
+      "candidateCount": 2130,
+      "searchPoolSize": 2130,
+      "searchPolicy": "all_allowed_words"
+    },
+    "4": {
+      "word": "sare",
+      "entropy": 4.465363,
+      "expectedRemaining": 535.881158,
+      "worstBucket": 1379,
+      "candidateCount": 7186,
+      "searchPoolSize": 7186,
+      "searchPolicy": "all_allowed_words"
+    },
+    "5": {
+      "word": "tares",
+      "entropy": 6.161315,
+      "expectedRemaining": 387.678601,
+      "worstBucket": 1156,
+      "candidateCount": 15921,
+      "searchPoolSize": 5000,
+      "searchPolicy": "static_probe_top_5000"
+    },
+    "6": {
+      "word": "caries",
+      "entropy": 7.57306,
+      "expectedRemaining": 270.398607,
+      "worstBucket": 826,
+      "candidateCount": 29874,
+      "searchPoolSize": 5000,
+      "searchPolicy": "static_probe_top_5000"
+    },
+    "7": {
+      "word": "tarlies",
+      "entropy": 9.233025,
+      "expectedRemaining": 110.888471,
+      "worstBucket": 407,
+      "candidateCount": 41998,
+      "searchPoolSize": 5000,
+      "searchPolicy": "static_probe_top_5000"
+    },
+    "8": {
+      "word": "ceratins",
+      "entropy": 10.40438,
+      "expectedRemaining": 72.020086,
+      "worstBucket": 453,
+      "candidateCount": 51627,
+      "searchPoolSize": 5000,
+      "searchPolicy": "static_probe_top_5000"
+    },
+    "9": {
+      "word": "contrails",
+      "entropy": 11.530534,
+      "expectedRemaining": 33.069735,
+      "worstBucket": 198,
+      "candidateCount": 53402,
+      "searchPoolSize": 5000,
+      "searchPolicy": "static_probe_top_5000"
+    },
+    "10": {
+      "word": "centralise",
+      "entropy": 12.373943,
+      "expectedRemaining": 16.600933,
+      "worstBucket": 94,
+      "candidateCount": 45872,
+      "searchPoolSize": 5000,
+      "searchPolicy": "static_probe_top_5000"
+    }
+  }
+}

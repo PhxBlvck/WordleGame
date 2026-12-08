@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wordle 解题器</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <h1 id="appTitle">7 字母 Wordle 解题器</h1>
+          <p id="statusText">正在加载词表...</p>
+        </div>
+        <div class="mode-pill" id="modeText">初始化</div>
+      </header>
+
+      <section class="layout">
+        <aside class="control-panel">
+          <div class="length-control">
+            <label for="lengthSelect">词长</label>
+            <select id="lengthSelect" aria-label="词长"></select>
+          </div>
+
+          <label class="field-label" for="guessInput">当前猜测</label>
+          <input id="guessInput" class="word-input" maxlength="7" autocomplete="off" spellcheck="false" />
+
+          <div class="row-field">
+            <label for="answerInput">谜底（可选）</label>
+            <input id="answerInput" maxlength="7" autocomplete="off" spellcheck="false" />
+          </div>
+
+          <div class="feedback-row" id="feedbackTiles" aria-label="反馈格"></div>
+
+          <div class="row-field">
+            <label for="feedbackText">反馈文本</label>
+            <input id="feedbackText" maxlength="7" autocomplete="off" spellcheck="false" />
+          </div>
+
+          <div class="button-stack">
+            <button id="submitBtn" class="primary">提交反馈</button>
+            <button id="fillFeedbackBtn">根据谜底填充反馈</button>
+            <button id="useTopBtn">填入首选推荐</button>
+            <button id="undoBtn">撤销上一轮</button>
+            <button id="resetBtn" class="danger">重置</button>
+          </div>
+
+          <div class="legend">
+            <div><span class="swatch gray"></span>1 灰：不在谜底中</div>
+            <div><span class="swatch yellow"></span>2 黄：字母存在，位置不对</div>
+            <div><span class="swatch green"></span>3 绿：字母和位置都正确</div>
+            <div class="hint">0 回退清空上一格，Enter 空猜测时填首选，有猜测时提交。</div>
+          </div>
+        </aside>
+
+        <section class="workspace">
+          <section class="history-panel">
+            <div class="panel-header">
+              <h2>猜测记录</h2>
+              <span>每一行对应一轮猜测和反馈</span>
+            </div>
+            <div id="historyBoard" class="history-board"></div>
+          </section>
+
+          <section class="recommend-panel">
+            <div class="panel-header">
+              <h2>推荐下一猜</h2>
+              <span id="candidateText">候选数量：-</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>单词</th>
+                    <th>信息量</th>
+                    <th>预计剩余</th>
+                    <th>最坏剩余</th>
+                    <th>答案候选</th>
+                    <th>模式</th>
+                  </tr>
+                </thead>
+                <tbody id="recommendBody"></tbody>
+              </table>
+            </div>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

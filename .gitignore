@@ -1,0 +1,28 @@
+# Python and desktop build artifacts
+.conda/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.spec.bak
+
+# PyInstaller output anywhere in the repo
+**/build/
+**/dist/
+
+# Local/editor files
+.vscode/
+.idea/
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+
+# Web build artifacts if a bundler is added later
+node_modules/
+web/dist/
+web/.vite/
+
+# Raw reproducibility input is large; generated 5/6/7-letter lists are committed.
+desktop/python/data/words_alpha_raw.txt
